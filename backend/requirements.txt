@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+earthengine-api
+google-auth
+pydantic
+python-multipart
+torch
+torchvision
+timm
+rasterio
+numpy
+pillow
